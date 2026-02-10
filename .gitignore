@@ -1,0 +1,39 @@
+# Laravel
+/inventory-system/node_modules
+/inventory-system/vendor
+/inventory-system/storage/*.key
+/inventory-system/.env
+/inventory-system/.env.backup
+/inventory-system/.phpunit.result.cache
+/inventory-system/Homestead.json
+/inventory-system/Homestead.yaml
+/inventory-system/npm-debug.log
+/inventory-system/yarn-error.log
+/inventory-system/.DS_Store
+/inventory-system/public/hot
+/inventory-system/public/storage
+/inventory-system/storage/logs/*
+/inventory-system/storage/framework/cache/*
+/inventory-system/storage/framework/sessions/*
+/inventory-system/storage/framework/views/*
+
+# Next.js
+/frontend/node_modules
+/frontend/.next
+/frontend/out
+/frontend/build
+/frontend/.DS_Store
+/frontend/*.log
+/frontend/.env*.local
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db

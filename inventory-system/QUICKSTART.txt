@@ -1,0 +1,96 @@
+=====================================
+INVENTORY MANAGEMENT SYSTEM
+Quick Start Guide
+=====================================
+
+PREREQUISITES:
+✓ XAMPP installed
+✓ Composer installed
+✓ PHP 8.1 or higher
+
+INSTALLATION (5 MINUTES):
+
+1. START XAMPP
+   - Open XAMPP Control Panel
+   - Start Apache and MySQL
+
+2. CREATE DATABASE
+   - Go to http://localhost/phpmyadmin
+   - Create database: inventory_system
+
+3. RUN INSTALLATION
+   - Open Command Prompt in inventory-system folder
+   - Run: install.bat
+   - Follow the prompts
+
+4. START SERVER
+   - Run: php artisan serve
+   - Open browser: http://localhost:8000
+
+MANUAL INSTALLATION:
+
+cd inventory-system
+composer install
+php artisan key:generate
+php artisan migrate
+php artisan db:seed (optional)
+php artisan serve
+
+=====================================
+
+FIRST STEPS:
+
+1. Add Categories (e.g., Electronics, Furniture)
+2. Add Products with SKU and pricing
+3. Add Suppliers
+4. Record Stock Movements
+
+=====================================
+
+DEFAULT SETTINGS:
+
+Database: inventory_system
+Host: 127.0.0.1
+Port: 3306
+Username: root
+Password: (empty)
+
+To change: Edit .env file
+
+=====================================
+
+TROUBLESHOOTING:
+
+Problem: Database connection error
+Solution: Check MySQL is running, database exists
+
+Problem: Composer not found
+Solution: Install Composer from getcomposer.org
+
+Problem: Port 8000 in use
+Solution: php artisan serve --port=8080
+
+=====================================
+
+FEATURES:
+
+✓ Product Management (Add/Edit/Delete)
+✓ Category Management
+✓ Supplier Management
+✓ Stock Movement Tracking (IN/OUT)
+✓ Low Stock Alerts
+✓ Dashboard with Statistics
+✓ Responsive Bootstrap Design
+
+=====================================
+
+SUPPORT:
+
+For detailed documentation, see:
+- README.md (Full documentation)
+- SETUP_GUIDE.md (Step-by-step setup)
+- FEATURES.md (Complete feature list)
+
+=====================================
+
+ENJOY YOUR INVENTORY SYSTEM!
